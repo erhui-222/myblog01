@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}
+
+.prose a {
+  @apply text-indigo-600 underline underline-offset-2;
+}
+
+.prose pre {
+  @apply bg-slate-900 text-slate-100;
+}
+
+.prose code::before,
+.prose code::after {
+  content: "" !important;
+}
